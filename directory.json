@@ -79,7 +79,7 @@
 	"flingern": "https://raw.githubusercontent.com/Neanderfunk/communities/refs/heads/master/Flingern-api.json",
 	"flensburg" : "https://freifunk-flensburg.de/api/api.json",
 	"forchheim" : "https://raw.githubusercontent.com/FreifunkFranken/freifunkfranken-community/master/forchheim.json",
-	"frankfurt_am_main" : "https://api.ffm.freifunk.net/ff-frankfurt.json",
+	"frankfurt_am_main" : "https://api.ffm.freifunk.net/freifunk-frankfurt-am-main.json",
 	"freiburg" : "https://api.freifunkkarte.de/fffr/de/freiburg/0/json",
 	"freudenberg" : "https://raw.githubusercontent.com/Neanderfunk/communities/refs/heads/master/Freudenberg-api.json",
 	"friedrichshafen" : "https://raw.githubusercontent.com/ffbsee/api/master/fffriedrichshafen.json",
